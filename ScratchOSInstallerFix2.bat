@@ -84,5 +84,7 @@ echo.
 echo Save downloads to:
 echo C:\Users\Scratch Cat\
 echo.
+echo also remember to set 1b7a24b85b87a779c9ea56a9d7155e16.jpg as your pfp (in Windows) and images (17).jpeg as background
+echo and unextract the scratch cursors and click a .bat that applys the cursor and then the opener of the cursor settings!
 echo Press any key to exit...
 pause >nul
